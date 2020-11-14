@@ -6,3 +6,4 @@
   * [Slow Mode](commands-slowmode)
   * [Soft Ban](commands-softban)
   * [Strike](commands-strike)
+  * [Voice](commands-voice)
