@@ -1,5 +1,5 @@
 # Lindsey Wiki
-* [Home](https://github.com/myproject/wiki/Home)
+* [Home](Home)
 * **Commands**
   * [Leaderboards](commands-leaderboards)
   * [Reaction Roles](commands-reaction-roles)
