@@ -7,3 +7,4 @@
   * [Soft Ban](commands-softban)
   * [Strike](commands-strike)
   * [Voice](commands-voice)
+  * [Prefix](commands-prefix)
