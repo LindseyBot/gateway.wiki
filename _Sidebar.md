@@ -1,4 +1,4 @@
-# My menu
+# Lindsey Wiki
 * [Home](https://github.com/myproject/wiki/Home)
 * **Commands**
   * [Leaderboards](commands-leaderboards)
