@@ -25,3 +25,21 @@ L!strike @lindsey
 L!strike @lindsey Not sending images
 L!strike 2 @lindsey Not sending images
 ```
+
+### History
+
+It's also possible to consult a user's strike history, checking how many strikes they have and information about the latest strike. This is done by using a similarly-named command.
+
+📜 Names: `strikes`.
+<br/>
+🔒 Permissions: `commands.strikes`
+
+**Syntax**:
+```bash
+L!strikes <member>
+```
+
+**Examples**:
+```bash
+L!strikes @lindsey
+```
