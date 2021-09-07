@@ -1,0 +1,46 @@
+This is the command implementation matrix for Lindsey, which defines where each command is, and what module it is part of.
+
+| Name | Module | Worker | Status |
+|---|---|---|---|
+| /profile | Base | Gateway | 0% |
+| /help | Base | Gateway | 0% |
+| /about | Base | Gateway | 0% |
+|---|---|---|---|
+| /hackban | Moderation | Gateway | 0% |
+| /prune | Moderation | Gateway | 0% |
+| /softban | Moderation | Gateway | 0% |
+| /voice | Moderation | Gateway | 0% |
+| /massban | Moderation | Gateway | 0% |
+| /raid | Moderation | Gateway | 0% |
+| /reference | Moderation | Gateway | 0% |
+| /permissions | Moderation | Gateway | 0% |
+|---|---|---|---|
+| /cookies | Economy | Economy | 0% |
+| /leaderboard | Economy | Economy | 0% |
+| /blackjack | Economy | Economy | 0% |
+| /scramble | Economy | Economy | 0% |
+| /slot | Economy | Economy | 0% |
+| /bet | Economy | Economy | 0% |
+| /store | Economy | Economy | 0% |
+| /bank | Economy | Economy | 0% |
+|---|---|---|---|
+| /calc | Fun | Fun | 0% |
+| /color | Fun | Fun | 0% |
+| /flip | Fun | Fun | 0% |
+| /quote | Fun | Fun | 0% |
+| /safebooru | Fun | Fun | 0% |
+| /roll | Fun | Fun | 0% |
+|---|---|---|---|
+| /nsfw | NSFW | NSFW | 0% |
+|---|---|---|---|
+| /define | Wiki | Wiki | 0% |
+| /hearthstone | Wiki | Wiki | 0% |
+| /pokedex | Wiki | Wiki | 0% |
+|---|---|---|---|
+| /picarto | Info | Info | 0% |
+| /kitsu | Info | Info | 0% |
+| /mal | Info | Info | 0% |
+| /anime | Info | Info | 0% |
+| /twitch | Info | Info | 0% |
+| /apoiase | Info | Info | 0% |
+| /catarse | Info | Info | 0% |
