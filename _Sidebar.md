@@ -1,5 +1,6 @@
 # Lindsey Wiki
 * [Home](Home)
+* [Command Matrix](command-matrix)
 * **Commands**
   * [Leaderboards](commands-leaderboards)
   * [Reaction Roles](commands-reaction-roles)
