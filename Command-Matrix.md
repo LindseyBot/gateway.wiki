@@ -37,10 +37,10 @@ This is the command implementation matrix for Lindsey, which defines where each 
 | /hearthstone | Wiki | Wiki | 100% |
 | /pokedex | Wiki | Wiki | 100% |
 |---|---|---|---|
-| /picarto | Info | Info | 0% |
-| /kitsu | Info | Info | 0% |
+| /picarto | Info | Info | 100% |
+| /kitsu | Info | Info | 100% |
 | /mal | Info | Info | 0% |
-| /anime | Info | Info | 0% |
+| /anime | Info | Info | 100% |
 | /twitch | Info | Info | 0% |
-| /apoiase | Info | Info | 0% |
+| /apoiase | Info | Info | 100% |
 | /catarse | Info | Info | 0% |
