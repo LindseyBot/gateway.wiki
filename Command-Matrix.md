@@ -39,7 +39,7 @@ This is the command implementation matrix for Lindsey, which defines where each 
 |---|---|---|---|
 | /picarto | Info | Info | 100% |
 | /kitsu | Info | Info | 100% |
-| /mal | Info | Info | 0% |
+| /mal | Info | Info | 100% |
 | /anime | Info | Info | 100% |
 | /twitch | Info | Info | 0% |
 | /apoiase | Info | Info | 100% |
