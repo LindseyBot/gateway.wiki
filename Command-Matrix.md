@@ -6,9 +6,9 @@ This is the command implementation matrix for Lindsey, which defines where each 
 | /help | Base | Gateway | 0% |
 | /about | Base | Gateway | 0% |
 |---|---|---|---|
-| /hackban | Moderation | Gateway | 0% |
+| /hackban | Moderation | Gateway | 100% |
 | /prune | Moderation | Gateway | 0% |
-| /softban | Moderation | Gateway | 0% |
+| /softban | Moderation | Gateway | 100% |
 | /voice | Moderation | Gateway | 0% |
 | /massban | Moderation | Gateway | 0% |
 | /raid | Moderation | Gateway | 0% |
