@@ -15,7 +15,7 @@ This is the command implementation matrix for Lindsey, which defines where each 
 | /reference | Moderation | Gateway | 0% |
 |---|---|---|---|
 | /cookies | Economy | Economy | 50% |
-| /leaderboard | Economy | Economy | 0% |
+| /leaderboard | Economy | Economy | 50% |
 | /blackjack | Economy | Economy | 0% |
 | /scramble | Economy | Economy | 0% |
 | /slot | Economy | Economy | 0% |
