@@ -13,7 +13,6 @@ This is the command implementation matrix for Lindsey, which defines where each 
 | /massban | Moderation | Gateway | 0% |
 | /raid | Moderation | Gateway | 0% |
 | /reference | Moderation | Gateway | 0% |
-| /permissions | Moderation | Gateway | 0% |
 |---|---|---|---|
 | /cookies | Economy | Economy | 50% |
 | /leaderboard | Economy | Economy | 0% |
