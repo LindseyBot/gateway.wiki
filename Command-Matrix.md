@@ -24,7 +24,7 @@ This is the command implementation matrix for Lindsey, which defines where each 
 | /bank | Economy | Economy | 0% |
 |---|---|---|---|
 | /calc | Fun | Fun | 90% |
-| /color | Fun | Fun | 0% |
+| /color | Fun | Fun | 100% |
 | /flip | Fun | Fun | 100% |
 | /quote | Fun | Fun | 0% |
 | /safebooru | Fun | Fun | 0% |
