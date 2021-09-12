@@ -26,16 +26,16 @@ This is the command implementation matrix for Lindsey, which defines where each 
 |---|---|---|---|
 | /calc | Fun | Fun | 90% |
 | /color | Fun | Fun | 0% |
-| /flip | Fun | Fun | 0% |
+| /flip | Fun | Fun | 100% |
 | /quote | Fun | Fun | 0% |
 | /safebooru | Fun | Fun | 0% |
-| /roll | Fun | Fun | 0% |
+| /roll | Fun | Fun | 100% |
 |---|---|---|---|
 | /nsfw | NSFW | NSFW | 0% |
 |---|---|---|---|
-| /define | Wiki | Wiki | 0% |
-| /hearthstone | Wiki | Wiki | 0% |
-| /pokedex | Wiki | Wiki | 0% |
+| /define | Wiki | Wiki | 100% |
+| /hearthstone | Wiki | Wiki | 100% |
+| /pokedex | Wiki | Wiki | 100% |
 |---|---|---|---|
 | /picarto | Info | Info | 0% |
 | /kitsu | Info | Info | 0% |
