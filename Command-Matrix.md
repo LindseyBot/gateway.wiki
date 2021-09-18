@@ -40,6 +40,6 @@ This is the command implementation matrix for Lindsey, which defines where each 
 | /kitsu | Info | Info | 100% |
 | /mal | Info | Info | 100% |
 | /anime | Info | Info | 100% |
-| /twitch | Info | Info | 0% |
+| /twitch | Info | Info | 99% |
 | /apoiase | Info | Info | 100% |
-| /catarse | Info | Info | 0% |
+| /catarse | Info | Info |99% |
