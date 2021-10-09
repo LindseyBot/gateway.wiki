@@ -19,7 +19,7 @@ This is the command implementation matrix for Lindsey, which defines where each 
 | /blackjack | Economy | Economy | 0% |
 | /scramble | Economy | Economy | 0% |
 | /slot | Economy | Economy | 0% |
-| /bet | Economy | Economy | 0% |
+| /bet | Economy | Economy | 50% |
 | /store | Economy | Economy | 0% |
 | /bank | Economy | Economy | 0% |
 |---|---|---|---|
